@@ -1,0 +1,223 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #f1f1f5;
+  background: #0b0b12;
+
+  --bg: #0b0b12;
+  --surface: #13131d;
+  --surface-hover: #1b1b29;
+  --white: #f1f1f5;
+  --muted: #a4a4b5;
+  --purple: #a78bfa;
+  --blue: #60a5fa;
+  --pink: #f472b6;
+  --border: rgba(255, 255, 255, 0.09);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--white);
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Space Grotesk', sans-serif;
+  letter-spacing: -0.04em;
+}
+
+p {
+  line-height: 1.75;
+}
+
+a {
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Fundos */
+.bg-pink-50,
+.bg-pink-100,
+.bg-white {
+  background-color: var(--surface) !important;
+}
+
+.bg-gray-900 {
+  background-color: var(--bg) !important;
+}
+
+/* Textos */
+.text-gray-900 {
+  color: var(--white) !important;
+}
+
+.text-gray-700,
+.text-gray-600 {
+  color: #c2c2d0 !important;
+}
+
+.text-gray-500 {
+  color: var(--muted) !important;
+}
+
+/* Destaques */
+.text-pink-500,
+.text-pink-600 {
+  color: var(--purple) !important;
+}
+
+/* Botões */
+.bg-pink-500 {
+  background: linear-gradient(110deg, #8b5cf6, #6366f1) !important;
+}
+
+.hover\:bg-pink-600:hover {
+  background: linear-gradient(110deg, #7c3aed, #4f46e5) !important;
+}
+
+/* Bordas e cartões */
+.border-pink-200 {
+  border-color: var(--border) !important;
+}
+
+.rounded-2xl {
+  border-radius: 18px;
+}
+
+.shadow-md,
+.shadow-lg,
+.shadow-xl {
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.22) !important;
+}
+
+/* Interação */
+.hover\:shadow-lg:hover,
+.hover\:shadow-xl:hover {
+  box-shadow: 0 16px 40px rgba(139, 92, 246, 0.12) !important;
+}
+
+/* Foco acessível */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 4px;
+}
+
+/* Seleção */
+::selection {
+  background: rgba(167, 139, 250, 0.35);
+  color: white;
+}
+
+/* Barra de rolagem */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #39334e;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--purple);
+}
+
+
+/* =================================
+   TEMA CLARO
+================================= */
+
+html.light,
+html.light body {
+  background: #f5f3ff;
+  color: #171426;
+}
+
+/* Fundos principais */
+html.light [class*="bg-[#09090f]"],
+html.light [class*="bg-[#0e0e17]"],
+html.light [class*="bg-[#11111b]"],
+html.light [class*="bg-[#13131e]"],
+html.light [class*="bg-[#151521]"],
+html.light [class*="bg-[#191927]"] {
+  background-color: #ffffff !important;
+}
+
+/* Cabeçalho */
+html.light header {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border-color: #e5e0f5 !important;
+}
+
+html.light header a,
+html.light header button {
+  color: #29223e;
+}
+
+/* Textos */
+html.light .text-white {
+  color: #211a35 !important;
+}
+
+html.light .text-gray-300,
+html.light .text-gray-400 {
+  color: #625b73 !important;
+}
+
+html.light .text-gray-500,
+html.light .text-gray-600 {
+  color: #777087 !important;
+}
+
+/* Bordas */
+html.light [class*="border-white"] {
+  border-color: #e5e0f5 !important;
+}
+
+/* Cartões e painéis */
+html.light article,
+html.light [class*="rounded-2xl"][class*="border"] {
+  border-color: #e5e0f5;
+}
+
+/* Menu mobile */
+html.light header .bg-white\/5 {
+  background-color: #f3efff !important;
+}
+
+/* Rodapé */
+html.light footer {
+  background: #f0ecfa !important;
+  border-color: #e5e0f5 !important;
+}
+
+/* Botão de tema */
+html.light header button {
+  background-color: #f3efff;
+}
