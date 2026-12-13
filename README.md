@@ -12,6 +12,9 @@ Este portfólio foi desenvolvido com React e tem como objetivo apresentar minha 
 
 Durante o desenvolvimento, procurei colocar em prática os conhecimentos adquiridos na faculdade e nos meus estudos, além de experimentar ideias para criar uma identidade visual que combine comigo.
 
+**Acesse o projeto publicado:**  
+https://portifolio-profissional-julyannerocha-m385y219f-julyanne.vercel.app/
+
 ## Tecnologias utilizadas
 
 - React
@@ -36,15 +39,11 @@ Durante o desenvolvimento, procurei colocar em prática os conhecimentos adquiri
 
 ### Versão desktop
 
-Adicione aqui uma captura de tela do portfólio aberto no computador.
-
 ![Portfólio versão desktop](./screenshots/desktop.png)
 
 ### Versão mobile
 
-Adicione aqui uma captura de tela do portfólio aberto no celular.
-
-![Portfólio versão mobile](./screenshots/mobile.png)
+*A versão mobile foi testada em um dispositivo celular, garantindo a adaptação do layout para telas menores.*
 
 ## Como executar o projeto
 
@@ -52,44 +51,56 @@ Para executar o projeto localmente, siga os passos:
 
 1. Clone o repositório:
 
-   ```bash
-   git clone URL_DO_REPOSITORIO
-   ```
+```bash
+git clone https://github.com/jualves27/portifolio-profissional-julyannerocha.git
+```
 
 2. Entre na pasta do projeto:
 
-   ```bash
-   cd portifolio-profissional-julyanne
-   ```
+```bash
+cd portifolio-profissional-julyannerocha
+```
 
 3. Instale as dependências:
 
-   ```bash
-   npm install
-   ```
+```bash
+npm install
+```
 
 4. Inicie o servidor de desenvolvimento:
 
-   ```bash
-   npm run dev
-   ```
+```bash
+npm run dev
+```
 
 5. Para verificar a compilação de produção:
 
-   ```bash
-   npm run build
-   ```
+```bash
+npm run build
+```
 
 6. Para executar a verificação de código:
 
-   ```bash
-   npm run lint
-   ```
+```bash
+npm run lint
+```
 
 ## O que aprendi desenvolvendo este projeto?
 
-Esse projeto foi uma oportunidade de colocar em prática várias coisas que estou aprendendo.
+Esse projeto foi uma oportunidade de colocar em prática vários conhecimentos que estou adquirindo durante minha formação.
 
-Consegui trabalhar melhor com componentes reutilizáveis, organização de pastas, navegação entre páginas com React Router, Context API e consumo de APIs.
+Consegui trabalhar melhor com componentes reutilizáveis, organização de pastas, navegação entre páginas com React Router DOM, Context API e consumo de APIs.
 
-Também pude praticar
+Também pratiquei a criação de layouts responsivos, a implementação de temas claro e escuro e a publicação de uma aplicação utilizando a Vercel.
+
+## A importância de publicar e documentar um projeto
+
+Publicar meu portfólio foi importante porque permitiu que outras pessoas pudessem acessar e conhecer meu trabalho, mesmo sem precisar executar o projeto no próprio computador.
+
+Além disso, manter um README organizado facilita o entendimento do projeto, apresenta as tecnologias utilizadas e demonstra como executar a aplicação.
+
+Acredito que um portfólio publicado e bem documentado é uma forma importante de apresentar minhas habilidades, demonstrar minha evolução e construir minha presença profissional na área de tecnologia.
+
+---
+
+Desenvolvido por **Julyanne Rocha Alves** 
