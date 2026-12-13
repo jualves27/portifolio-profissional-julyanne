@@ -1,7 +1,5 @@
-
-import { createContext, useContext, useEffect, useState } from "react";
-
-const ThemeContext = createContext(null);
+import { useEffect, useState } from "react";
+import { ThemeContext } from "./ThemeContext";
 
 export function ThemeProvider({ children }) {
   const [tema, setTema] = useState(() => {
@@ -26,14 +24,4 @@ export function ThemeProvider({ children }) {
       {children}
     </ThemeContext.Provider>
   );
-}
-
-export function useTheme() {
-  const contexto = useContext(ThemeContext);
-
-  if (!contexto) {
-    throw new Error("useTheme deve ser usado dentro de ThemeProvider");
-  }
-
-  return contexto;
 }

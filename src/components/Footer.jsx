@@ -79,7 +79,7 @@ export default function Footer() {
         {/* CRÉDITOS */}
         <div className="border-t border-white/10 mt-12 pt-7 flex flex-col md:flex-row justify-between gap-3 text-sm text-gray-500">
           <p>
-            © {new Date().getFullYear()} Julyanne. Todos os direitos reservados.
+          © 2026 Julyanne. Todos os direitos reservados.
           </p>
 
           <p>

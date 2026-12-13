@@ -1,14 +1,16 @@
-# Meu Portfólio — Julyanne
+# Meu Portfólio — Julyanne Rocha Alves
 
-Oi! Seja bem-vindo(a) ao meu portfólio!
+Olá! Seja bem-vindo(a) ao meu portfólio!
 
-Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) e estou construindo minha trajetória na área de tecnologia. Tenho interesse principalmente em desenvolvimento front-end e design de interfaces. Criei este projeto para reunir um pouco do que venho aprendendo e desenvolvendo.
+Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) e estou construindo minha trajetória na área de tecnologia. Tenho interesse principalmente em desenvolvimento front-end e design de interfaces.
+
+Criei este projeto para reunir um pouco do que venho aprendendo e desenvolvendo durante minha jornada na programação.
 
 ## Sobre o projeto
 
-Esse portfólio foi desenvolvido com React e é um espaço para apresentar um pouco sobre mim, minhas habilidades, meus projetos e minha evolução na programação.
+Este portfólio foi desenvolvido com React e tem como objetivo apresentar minha trajetória, habilidades, projetos e evolução na programação.
 
-Durante o desenvolvimento, procurei colocar em prática os conhecimentos que venho adquirindo na faculdade e nos meus estudos, além de experimentar ideias para deixar o site com uma identidade visual que combine comigo.
+Durante o desenvolvimento, procurei colocar em prática os conhecimentos adquiridos na faculdade e nos meus estudos, além de experimentar ideias para criar uma identidade visual que combine comigo.
 
 ## Tecnologias utilizadas
 
@@ -18,29 +20,76 @@ Durante o desenvolvimento, procurei colocar em prática os conhecimentos que ven
 - React Router DOM
 - Context API
 - HTML e CSS
+- Vite
 - PokeAPI
 
-## O que você encontra por aqui?
+## Funcionalidades
 
-- **Início:** uma apresentação sobre mim e meus interesses.
-- **Sobre mim:** um pouco da minha trajetória, habilidades e cursos.
-- **Projetos:** alguns dos trabalhos que já desenvolvi durante meus estudos.
-- **Contato:** formas de encontrar e acompanhar meu trabalho.
+- Navegação entre páginas utilizando React Router DOM.
+- Alternância entre tema claro e escuro.
+- Salvamento da preferência de tema no navegador.
+- Consumo da PokeAPI para exibir informações de Pokémon.
+- Layout responsivo para diferentes tamanhos de tela.
+- Seções de apresentação, projetos e contato.
 
-Também implementei algumas funcionalidades, como a alternância entre tema claro e escuro, com a preferência salva no navegador, e uma seção que busca informações de Pokémon através de uma API.
+## Prévia do projeto
 
-## O que aprendi desenvolvendo esse projeto?
+### Versão desktop
+
+Adicione aqui uma captura de tela do portfólio aberto no computador.
+
+![Portfólio versão desktop](./screenshots/desktop.png)
+
+### Versão mobile
+
+Adicione aqui uma captura de tela do portfólio aberto no celular.
+
+![Portfólio versão mobile](./screenshots/mobile.png)
+
+## Como executar o projeto
+
+Para executar o projeto localmente, siga os passos:
+
+1. Clone o repositório:
+
+   ```bash
+   git clone URL_DO_REPOSITORIO
+   ```
+
+2. Entre na pasta do projeto:
+
+   ```bash
+   cd portifolio-profissional-julyanne
+   ```
+
+3. Instale as dependências:
+
+   ```bash
+   npm install
+   ```
+
+4. Inicie o servidor de desenvolvimento:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Para verificar a compilação de produção:
+
+   ```bash
+   npm run build
+   ```
+
+6. Para executar a verificação de código:
+
+   ```bash
+   npm run lint
+   ```
+
+## O que aprendi desenvolvendo este projeto?
 
 Esse projeto foi uma oportunidade de colocar em prática várias coisas que estou aprendendo.
 
 Consegui trabalhar melhor com componentes reutilizáveis, organização de pastas, navegação entre páginas com React Router, Context API e consumo de APIs.
 
-Ainda tenho muito a aprender e melhorar, mas cada projeto é uma oportunidade de ganhar mais experiência, testar novas ideias e evoluir um pouco mais.
-
-## Desenvolvido por
-
-**Julyanne Rocha Alves**
-
-GitHub: [@jualves27](https://github.com/jualves27)
-
-Em constante aprendizado, sempre buscando criar coisas novas.
+Também pude praticar
